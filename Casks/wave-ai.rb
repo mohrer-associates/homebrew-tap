@@ -1,6 +1,6 @@
 cask "wave-ai" do
-  version "2.3.6"
-  sha256 "08550cf64046b1581b34d894c06aa30e5c82ac1c69a34d428aadfa10867c215b"
+  version "2.3.8"
+  sha256 "885f5537512ee1e7d5e5497c8452227a520e0c92d0a9315a128af64ce27aa448"
 
   url "https://j2i8lgdonziyik2f.public.blob.vercel-storage.com/Wave-AI-Desktop-#{version}-mac-universal.dmg"
   name "Wave AI"
